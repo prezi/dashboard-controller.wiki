@@ -6,4 +6,4 @@ This page provides information to help you **set up a new system** and **use an 
 
 ## Contact us
 
-If we did'n answer all your questions, feel free to [contact us](github.com/prezi/dashboard-controller/wiki/Contact-us) anytime.
+If you have more questions, feel free to [contact us](github.com/prezi/dashboard-controller/wiki/Contact-us) anytime.
