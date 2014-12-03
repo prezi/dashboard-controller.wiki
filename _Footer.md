@@ -1,2 +1,2 @@
 
-[Architecture](github.com/prezi/dashboard-controller/wiki/Architecture) | [User Manual](github.com/prezi/dashboard-controller/wiki/How-to-use%3F) | [Set Up](github.com/prezi/dashboard-controller/wiki/Set-Up) | [Tests](github.com/prezi/dashboard-controller/wiki/Tests)
+[User Manual](github.com/prezi/dashboard-controller/wiki/How-to-use%3F) | [Implementation](github.com/prezi/dashboard-controller/wiki/Implementation) | [Set Up](github.com/prezi/dashboard-controller/wiki/Set-Up)
