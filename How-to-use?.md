@@ -28,4 +28,8 @@ Tip: for displaying funny gifs from google search please choose 'copy this image
 
 In case of a 'dashboard is offline', please refresh the website, and check if the dashboard is plugged in. If the device is turned off or unplugged, plug it in and restart it. After startup the device should automatically appear in the list of available dashboards. After restarting a device, please don't forget to refresh the webpage.
 
+
+***
+
+
 Got more questions? Need help? Please go ahead and [contact us](github.com/prezi/dashboard-controller/wiki/Contact-us).
