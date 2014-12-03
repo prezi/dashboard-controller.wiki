@@ -1,10 +1,8 @@
-Set Up
-------------------
+## Set Up
 
 If you are not familiar with Go and run into trouble with the following instructions, please visit  ["How to Write Go Code"](https://golang.org/doc/code.html) for more details. In particular, pay attention to the GOPATH environment variable. 
 
 ####Master
-------------------
 
 You will need [Go](https://golang.org/) installed to run and/or compile the source code. 
 Clone this repository to the machine that will run the master. 
@@ -14,7 +12,6 @@ To run the code from the cloned repository directory,
     dashboard-controller$ go run src/master/master.go
 
 ####Slave
-------------------
 
 Again, you will need [Go](https://golang.org/) installed to run and/or compile the source code. We recommend that you compile the slave.go file to produce a binary file executable on one slave machine, then copy the slave binary file to all your slaves. A slave does not need Go installed to run the binary file, so you can save yourself the Go installation time for each slave. (We used Raspberry Pis as slaves, and each Go installation took 70-100 minutes.)
 
