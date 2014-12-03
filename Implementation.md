@@ -1,4 +1,4 @@
-# Architecture
+## Architecture
 
 You can find a short description about the current architecture of the project bellow.
 
@@ -10,7 +10,7 @@ You can find a short description about the current architecture of the project b
   - Parses the input and passes JSON to proper slave. 
   - Compatible with OS X. 
 
-# Tests
+## Tests
 
 In order to run the tests, first install [Go](https://golang.org/)'s [testify](https://godoc.org/github.com/stretchr/testify) package with the command
 
