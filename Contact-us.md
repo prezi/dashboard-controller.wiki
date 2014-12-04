@@ -6,7 +6,5 @@ If you're missing a feature or got a complaint about an existing one, don't hesi
 
 ## Email
 
-You can contact us at .
-
-## Google Group
+You can contact us at dashboard-controller@prezi.com
 
