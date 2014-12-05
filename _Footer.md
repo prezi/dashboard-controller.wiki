@@ -1,2 +1,2 @@
 
-[User Manual](github.com/prezi/dashboard-controller/wiki/How-to-use%3F) | [Implementation](github.com/prezi/dashboard-controller/wiki/Implementation) | [Set Up](github.com/prezi/dashboard-controller/wiki/Set-Up) | [Contact](github.com/prezi/dashboard-controller/wiki/Contact-us) | Copyright © 2014 Prezi Inc
+Copyright © 2014 Prezi Inc. | [Contact](Contact) 

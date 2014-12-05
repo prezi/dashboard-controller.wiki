@@ -1,9 +1,9 @@
-## What is Dashboard Controller?
+## Dashboard Controller
 
-Welcome to the wiki page of **Prezi**'s **Dashboard Controller Project**, an easy-to-use open-source project that helps you manage the content displayed on your screens around the office.
+[**Dashboard Controller**](https://github.com/prezi/dashboard-controller) is an open-source project that allows users to remotely manage content displayed on screens reachable within a local area network. The system is optimized for OS X and Linux. 
 
-This page provides information to help you **set up a new system** and **use an already existing one**. You can also find information about the **technical details** of the project.
+This wiki provides information to help users **set up a new system** and **use an existing one**. You can also find information about the **technical details** of the project.
 
-## Contact us
+## Contact Us
 
-If you have more questions, feel free to [contact us](github.com/prezi/dashboard-controller/wiki/Contact-us) anytime.
+If you have any questions or feedback, please feel free to [contact us](https://github.com/prezi/dashboard-controller/wiki/Contact) anytime!
