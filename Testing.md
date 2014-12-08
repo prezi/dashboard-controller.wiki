@@ -1,3 +1,5 @@
+### Testing Go files
+
 In order to run the tests, first install [Go](https://golang.org/)'s [testify](https://godoc.org/github.com/stretchr/testify) package with the command
 
     dashboard-controller$ go get github.com/stretchr/testify
@@ -15,3 +17,18 @@ The -cover flag will output the test coverage %.
     dashboard-controller/src/master$ go test -cover
 
 For more testing options, please see the this [Go blog post](http://blog.golang.org/cover). 
+
+### Testing CoffeeScript files
+
+For testing CoffeeScript files we use the [Mocha](http://mochajs.org/) testing framework with [Chai](http://chaijs.com/) assertions. You also need to install [Node.js](http://nodejs.org/). We recommend using [npm](https://www.npmjs.org/) for installing [Mocha](http://mochajs.org/) and [Chai](http://chaijs.com/).
+You can install Mocha by using npm.
+
+    npm install -g mocha
+
+Similarly Chai can be installed by the following command.
+
+    npm install chai
+
+You can run the tests from the root folder of the Hubot application by the following command.
+
+    dashboard-controller/src/dashboard-hubot$ make test
