@@ -5,6 +5,13 @@ If you are not familiar with Go and run into trouble with the following instruct
 You will need [Go](https://golang.org/) installed to run and/or compile the source code. 
 Clone this repository to the machine that will run the master. 
 
+If you would like to use the webiste with user authentication, install the following dependencies, 
+
+    go get github.com/gorilla/mux
+    go get github.com/gorilla/securecookie
+
+and specify the user name and password in a file named user_authentication_data.txt in the directory dashboard-controller/src/website/hash/. user_authentication_data.txt should only contain two lines -- username on the first line, password on the second line. You may refer to user_authentication_data_for_testing.txt as an example. 
+
 To run the code from the cloned repository directory, 
 
     dashboard-controller$ go run src/master/master.go
