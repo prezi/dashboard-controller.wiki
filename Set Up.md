@@ -7,8 +7,8 @@ Clone this repository to the machine that will run the master.
 
 If you would like to use the webiste with user authentication, install the following dependencies, 
 
-    go get github.com/gorilla/mux
-    go get github.com/gorilla/securecookie
+    dashboard-controller$ go get github.com/gorilla/mux
+    dashboard-controller$ go get github.com/gorilla/securecookie
 
 and specify the user name and password in a file named user_authentication_data.txt in the directory dashboard-controller/src/website/hash/. user_authentication_data.txt should only contain two lines -- username on the first line, password on the second line. You may refer to user_authentication_data_for_testing.txt as an example. 
 
