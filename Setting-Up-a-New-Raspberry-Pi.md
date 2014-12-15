@@ -11,7 +11,7 @@ Note: From the official website the "download torrent" was significantly faster 
 [Hint!]: While the dd command is running, there’s no visible progress bar. Hit ctrl+t, it prints the number of transferred bits.
 
 ###Configure the system
-On first run a configuration window should appear. If not, log in with the following credentials:
+On first run a configuration window should appear, log in with the following credentials:
 * user: pi
 * password: raspberry
 
