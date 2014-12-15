@@ -12,7 +12,7 @@ Create the directory and move to there
 
 Get the binary from the master
 
-    curl [_master IP/domain_]:[_masterport - 5000 by default_]/get_slave_binary -X GET > slave
+    curl [master IP/domain]:[master port - 5000 by default]/get_slave_binary -X GET > slave
 
 Set the path
 
