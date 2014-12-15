@@ -87,12 +87,12 @@ and choose the third option 3. Enable Boot Desktop.. and choose 1. Console Text 
 ####Slave
 This description assumes, that you have followed [this](https://github.com/prezi/dashboard-controller/wiki/Setting-Up-a-New-Raspberry-Pi) description about how to set up a Pi, and your device automatically loads the GUI.
 
-# Install chromium
+##### Install chromium
 
     sudo apt-get update
     sudo apt-get install chromium
 
-# Get the binary
+##### Get the binary
 
 Create the directory and move to there
 
@@ -106,7 +106,7 @@ eg:
 
     curl 10.0.1.214:5000/get_slave_binary -X GET > slave
 
-# Set the path
+##### Set the path
 
 This step is optional but this way it’s easier to continue
 
@@ -115,7 +115,7 @@ This step is optional but this way it’s easier to continue
 (Note this is a temporary setting, by closing the terminal window your setting will be lost.
 If you want to make it permanent, put it in the end of the “~/.profile” file)
 
-# Run the slave
+##### Run the slave
 
 You can run the executable with a specified slave name and master IP address. 
  
@@ -128,7 +128,7 @@ Optionally, you can specify a port number for the slave and/or master with the -
     
 The slave will automatically map itself to the master and periodically emit heartbeats to the master. If the slave's heartbeats do not reach the master for some period of the time, the master will mark the slave as dead and remove it from the map of available slaves. 
 
-# Make the slave start automatically on system startup
+##### Make the slave start automatically on system startup
 
 open the GUI-s autostart file to edit:
 
