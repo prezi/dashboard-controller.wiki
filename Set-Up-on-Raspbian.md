@@ -23,7 +23,7 @@ You will need [Go](https://golang.org/) installed to run and/or compile the sour
     hg clone -u default https://code.google.com/p/go $HOME/go
     cd $HOME/go/src
 
-Choose one of these, ./make.bash without tests, ./all.bash with tests
+Choose one of these, ./make.bash without tests, ./all.bash with tests. Both will take some time to finish, around 70 minutes.
 
     ./make.bash
     ./all.bash
