@@ -3,8 +3,10 @@
 - [[Set Up | Set-Up]]
     - [[Master | Set-Up#master]]
     - [[Slave | Set-Up#slave]]
-- [[Submitting A URL on the website | Submitting-a-URL-on-the-website]]
-    - [[Troubleshooting | Submitting-a-URL-on-the-website#troubleshooting]]
+- [[Submitting A URL | Submitting-a-URL]]
+    - [[On the website | Submitting-a-URL#on-the-website]]
+        - [[Troubleshooting | Submitting-a-URL#troubleshooting]]
+    - [[On HipChat | Submitting-a-URL#on-hipchat]]
 
 ### Implementation 
 - [[Architecture | Architecture]]
