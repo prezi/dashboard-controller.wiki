@@ -85,14 +85,39 @@ Disabling the graphical interface might worth consideration as it takes lots of 
 and choose the third option 3. Enable Boot Desktop.. and choose 1. Console Text console, requiring login (default)
 
 ####Slave
+This description assumes, that you have followed [this](https://github.com/prezi/dashboard-controller/wiki/Setting-Up-a-New-Raspberry-Pi) description about how to set up a Pi, and your device automatically loads the GUI.
 
-Again, you will need [Go](https://golang.org/) installed to run and/or compile the source code. We recommend that you compile the slave.go file to produce a binary file executable on one slave machine, then copy the slave binary file to all your slaves. A slave does not need Go installed to run the binary file, so you can save yourself the Go installation time for each slave. (We used Raspberry Pis as slaves, and each Go installation took 70-100 minutes.)
+# Install chromium
 
-From the repository directory, compile slave code with the command, 
- 
-    dashboard-controller$ go install slave
+    sudo apt-get update
+    sudo apt-get install chromium
 
-Then run the executable with a specified slave name and master IP address. 
+# Get the binary
+
+Create the directory and move to there
+
+    mkdir -p ~/dashboard-controller/bin
+    cd ~/dashboard-controller/bin
+
+Get the binary from the master
+
+    curl [master IP/domain]:[master port - 5000 by default]/get_slave_binary -X GET > slave
+eg:
+
+    curl 10.0.1.214:5000/get_slave_binary -X GET > slave
+
+# Set the path
+
+This step is optional but this way it’s easier to continue
+
+    export PATH=$PATH:$HOME/dashboard-controller/bin
+
+(Note this is a temporary setting, by closing the terminal window your setting will be lost.
+If you want to make it permanent, put it in the end of the “~/.profile” file)
+
+# Run the slave
+
+You can run the executable with a specified slave name and master IP address. 
  
     dashboard-controller$ $GOPATH/bin/slave -slaveName="Main Lobby" -masterIP=10.0.0.195
 
@@ -102,3 +127,21 @@ Optionally, you can specify a port number for the slave and/or master with the -
     dashboard-controller$ $GOPATH/bin/slave -slaveName="Main Lobby" -port=9999 -masterIP=10.0.0.195 -masterPort=9090 
     
 The slave will automatically map itself to the master and periodically emit heartbeats to the master. If the slave's heartbeats do not reach the master for some period of the time, the master will mark the slave as dead and remove it from the map of available slaves. 
+
+# Make the slave start automatically on system startup
+
+open the GUI-s autostart file to edit:
+
+    sudo nano /etc/xdg/lxsession/LXDE/autostart
+
+After the initial comments (lines beginning with '#') add the following lines
+
+    # Auto-run slave
+    @slave [parameters]
+
+if you installed it globally or
+
+    # Auto-run slave
+    @path/to/slave/slave [parameters]
+
+If you want to run it with full path
