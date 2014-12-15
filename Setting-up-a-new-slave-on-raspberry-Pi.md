@@ -1,11 +1,11 @@
 This description assumes, that you have followed [this](https://github.com/prezi/dashboard-controller/wiki/Setting-Up-a-New-Raspberry-Pi) description about how to set up a Pi, and your device automatically loads the GUI.
 
-* Install chromium
+Install chromium
 
     sudo apt-get update
     sudo apt-get install chromium
 
-* Create the directory and move to there
+Create the directory and move to there
 
     mkdir -p ~/dashboard-controller/bin
     cd ~/dashboard-controller/bin
