@@ -1,6 +1,5 @@
 ### [[Home | ]]
 ### User Manual
-- [[Setting Up a New Raspberry Pi| Setting Up a New Raspberry Pi]]
 - [[Set Up | Set-Up]]
     - [[Master | Set-Up#master]]
     - [[Slave | Set-Up#slave]]
