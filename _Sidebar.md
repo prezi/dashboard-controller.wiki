@@ -3,8 +3,8 @@
 - [[Set Up | Set-Up]]
     - [[Master | Set-Up#master]]
     - [[Slave | Set-Up#slave]]
-- [[Submitting A URL | Submitting-a-URL]]
-    - [[Troubleshooting | Submitting-a-URL#troubleshooting]]
+- [[Submitting A URL on the website | Submitting-a-URL-on-the-website]]
+    - [[Troubleshooting | Submitting-a-URL-on-the-website#troubleshooting]]
 
 ### Implementation 
 - [[Architecture | Architecture]]
