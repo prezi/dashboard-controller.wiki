@@ -4,6 +4,6 @@ We used the open source [Hubot framework](https://hubot.github.com/) to implemen
 
 ## How to run the bot?
 
-Run the bot locally with the command
+Run the bot locally from the hubot folder with the command
 
-    HUBOT_HIPCHAT_JID="hipchat_jid" HUBOT_HIPCHAT_PASSWORD="secret_password" bin/hubot --adapter hipchat
+    dashboard-controller/src/hubot$ HUBOT_HIPCHAT_JID="hipchat_jid" HUBOT_HIPCHAT_PASSWORD="secret_password" bin/hubot --adapter hipchat
