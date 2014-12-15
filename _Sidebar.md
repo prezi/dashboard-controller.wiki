@@ -13,5 +13,6 @@
 - [[Master | Master]]
 - [[Slave | Slave]]
 - [[Testing | Testing]]
+- [[Hubot for HipChat | Hubot-for-HipChat]]
 
 ### [Contact](Contact)
