@@ -1,5 +1,3 @@
-In case you plan to use the Dashboard Controller with a Raspberry Pi and never used it before, we prepared a [simple guide to set up a new Raspberry Pi](https://github.com/prezi/dashboard-controller/wiki/New-Raspberry-Pi). You can also find a [detailed guide to set up this system](https://github.com/prezi/dashboard-controller/wiki/Set-Up-on-Raspbian) specifically for Raspberry.
-
 If you are not familiar with Go and run into trouble with the following instructions, please visit  ["How to Write Go Code"](https://golang.org/doc/code.html) for more details. In particular, pay attention to the GOPATH environment variable. 
 
 ####Master
