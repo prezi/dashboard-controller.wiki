@@ -1,6 +1,9 @@
 ### [[Home | ]]
 ### User Manual
-- [[Set Up | Set-Up]]
+- [[Set Up on Raspbian | Set-Up-on-Raspbian]]
+    - [[Master | Set-Up-on-Raspbian#master]]
+    - [[Slave | Set-Up-on-Raspbian#slave]]
+- [[Set Up on OS X | Set-Up]]
     - [[Master | Set-Up#master]]
     - [[Slave | Set-Up#slave]]
 - [[Submitting A URL | Submitting-a-URL]]
