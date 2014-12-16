@@ -84,7 +84,7 @@ Disabling the graphical interface might worth consideration as it takes lots of 
 
 and choose the third option 3. Enable Boot Desktop.. and choose 1. Console Text console, requiring login (default)
 
-####Slave
+##Slave
 This description assumes, that you have followed [this](https://github.com/prezi/dashboard-controller/wiki/Setting-Up-a-New-Raspberry-Pi) description about how to set up a Pi, and your device automatically loads the GUI.
 
 ##### Install chromium
