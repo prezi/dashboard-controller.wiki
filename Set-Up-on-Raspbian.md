@@ -1,5 +1,7 @@
 ##Master
 
+In case you plan to use the Dashboard Controller with a Raspberry Pi and never used it before, we prepared a [simple guide to set up a new Raspberry Pi](https://github.com/prezi/dashboard-controller/wiki/New-Raspberry-Pi). 
+
 ####Add SWAP area:
 The build needs some more memory than the Pi has by default. Simply type these to the console and let them do their job.
 
