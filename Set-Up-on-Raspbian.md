@@ -13,6 +13,8 @@ The build needs some more memory than the Pi has by default. Simply type these t
 
     run “free -m”
 
+[[images/Raspberry_SWAP_free-m.png]]
+
 and if you can see Swap, it was successful.
 
 ####You need mercurial to download the GO sources.
