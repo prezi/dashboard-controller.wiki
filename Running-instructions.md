@@ -1,15 +1,15 @@
 # Master
 
-Before you run the master, make it sure, that the src/website/hash/user_authentication_data.txt exists and contains the following information:
+Before you run the master, make it sure, that the src/website/hash/user_authentication_data.txt exists and contains these two lines:
 
-    username
-    password
+    [website username]
+    [website password]
 
 You can run the master locally in terminal from the root of the project with the following command:
 
     bin/master
 
-or if you installed globally (exported into the PATH variable - you can follow [this](http://www.wikihow.com/Change-the-Path-Variable-in-Linux) guide), in terminal from any directory:
+or if you installed the master globally (exported into the PATH variable - you can follow [this](http://www.wikihow.com/Change-the-Path-Variable-in-Linux) guide), you can run it from terminal in any directory:
 
     master
 
@@ -19,7 +19,7 @@ You can run the slave locally in terminal from the directory where you saved it 
 
     slave [flag arguments]
 
-or if you installed globally (exported into the PATH variable - you can follow [this](http://www.wikihow.com/Change-the-Path-Variable-in-Linux) guide), in terminal from any directory:
+If you installed the slave globally (exported into the PATH variable - you can follow [this](http://www.wikihow.com/Change-the-Path-Variable-in-Linux) guide), you can run it from terminal in any directory:
 
     slave [flag arguments]
 
