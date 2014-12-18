@@ -56,6 +56,13 @@ You need to build the binaries here, please note that if the master and the slav
      dashboard-controller$ go install master
      dashboard-controller$ go install slave
 
+####Configure user authentication
+After you installed master, you should configure the user authentication otherwise the master will fail.
+Create a file in the [project folder]/src/website/hash called user_authentication_data.txt which contains the following two lines:
+
+    [website username]
+    [website password]
+
 If you want to access them from anywhere add it to the end of the “~/.profile file” by
 
      export PATH=$PATH:$HOME/dashboard-controller/bin
@@ -68,14 +75,14 @@ Open the rc.local file to edit:
 After the initial comments (lines beginning with '#') add the following lines
 
     # Auto run dashboard controller master
-    master [parameters] &
+    master &
 
-(If the master is set to the “~/.profile file”)
+(If the [project folder]/bin is exported in the PATH in the “~/.profile file”)
 
 or 
 
     # Auto run dashboard controller master
-    ./home/pi/dashboard-controller/bin/master/master
+    ./home/pi/dashboard-controller/bin/master/master &
 
 You can check if the setup was successful by rebooting the system, and in a terminal window run 
 
@@ -123,12 +130,30 @@ If you want to make it permanent, put it in the end of the “~/.profile” file
 
 You can run the executable with a specified slave name and master IP address. 
  
-    dashboard-controller$ $GOPATH/bin/slave -slaveName="Main Lobby" -masterIP=10.0.0.195
+    slave [flag arguments]
 
-The slave will begin listening on its default port number: 8080. The master's default port number is 5000.
-Optionally, you can specify a port number for the slave and/or master with the -port and -masterPort flags, respectively.
- 
-    dashboard-controller$ $GOPATH/bin/slave -slaveName="Main Lobby" -port=9999 -masterIP=10.0.0.195 -masterPort=9090 
+#####Slave flag arguments
+
+
+* **-slaveName**
+
+With this flag you can set the desired name for the slave. If you don't add this flag, the default slave name is "SLAVE NAME UNSPECIFIED". If you want to use spaces, don't forget to put the name between quotes.
+
+* **-port**
+
+With this flag you can set the slave output port. Normally you don't need to change this. The default value is 8080.
+
+* **-masterIP**
+
+With this flag, specify the IP address of master. The default value is localhost.
+
+* **-masterPort**
+
+With this flag, specify the port number of master. The default port number is 5000.
+
+Example usage:
+
+    slave -slaveName="Main Lobby" -port=9999 -masterIP=10.0.0.195 -masterPort=9090
     
 The slave will automatically map itself to the master and periodically emit heartbeats to the master. If the slave's heartbeats do not reach the master for some period of the time, the master will mark the slave as dead and remove it from the map of available slaves. 
 
@@ -138,14 +163,44 @@ open the GUI-s autostart file to edit:
 
     sudo nano /etc/xdg/lxsession/LXDE/autostart
 
-After the initial comments (lines beginning with '#') add the following lines
+Comment out all preset function calls (they begin with @). We don't need them and disabling them makes the system faster.
+Add the following lines to the end of the file:
 
     # Auto-run slave
-    @slave [parameters]
+    @slave [flag arguments]
 
 if you installed it globally or
 
     # Auto-run slave
-    @path/to/slave/slave [parameters]
+    @path/to/slave/slave [flag arguments]
 
 If you want to run it with full path
+
+##### Make the slave start automatically on system startup with logging
+
+In this part it gets a little bit trickier. If you want to see the logs in a file, you have to redirect it, but you cannot do it in the LXDE autostart file, therefore we recommend a workaround and use a wrapper bash script.
+
+Create a bash file (let's call it slave_startup.sh) in the project root folder.
+Add the following lines:
+
+    #! /bin/bash
+    
+    [slave path/]slave [flag arguments] > [path/to/logfile] 2>&1 &
+
+An example file:
+
+    #! /bin/bash
+    
+    /home/pi/dashboard-controller/bin/slave -slaveName="local slave" > /home/pi/dashboard-controller/slave_log.txt 2>&1 &
+
+In the next step make it executable with `chmod +x slave_startup.sh`. Open the LXDE autostart file with `sudo nano /etc/xdg/lxsession/LXDE/autostart`. Comment out every line beginning with a @ by putting a # in the beginning of the line.
+Add a new line where you call the newly created bash script:
+
+    ./[path/to/the/script]/slave_autostart.sh
+
+An example file:
+
+    #@lxpanel --profile LXDE
+    #@pcmanfm --desktop --profile LXDE
+    #@xscreensaver -no-splash
+    sh /home/pi/dashboard-controller/slave_startup.sh
