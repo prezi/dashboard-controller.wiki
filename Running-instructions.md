@@ -25,13 +25,20 @@ If you installed the slave globally (exported into the PATH variable - you can f
 
 ## Slave flag arguments
 
-* -slaveName
+* **-slaveName**
+
 With this flag you can set the desired name for the slave. If you don't add this flag, the default slave name is "SLAVE NAME UNSPECIFIED". If you want to use spaces, don't forget to put the name between quotes.
-* -port
+
+* **-port**
+
 With this flag you can set the slave output port. Normally you don't need to change this. The default value is 8080.
-* -masterIP
+
+* **-masterIP**
+
 With this flag, specify the IP address of master.
-* -masterPort
+
+* **-masterPort**
+
 With this flag, specify the port number of master.
 
 Example usage:
