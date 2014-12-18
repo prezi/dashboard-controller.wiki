@@ -5,7 +5,7 @@ Guide for installation can be found in our [Set Up](https://github.com/prezi/das
 
 #### Rasbperry Pi:
 
-+ Rasbperry Pi model B or B+, it works on both,
++ Rasbperry Pi model B or B+, it works on both
 + [Raspbian](http://www.raspberrypi.org/), version: September 2014, release date: 2014-09-09, kernel version: 3.12
 
 #### Building the binaries:
