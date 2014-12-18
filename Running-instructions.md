@@ -43,4 +43,4 @@ With this flag, specify the port number of master.
 
 Example usage:
 
-`slave -slaveName="Main Lobby" -port=9999 -masterIP=10.0.0.195 -masterPort=9090 `
+    slave -slaveName="Main Lobby" -port=9999 -masterIP=10.0.0.195 -masterPort=9090
