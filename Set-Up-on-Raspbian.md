@@ -1,8 +1,8 @@
-##Master
+## Master
 
 In case you plan to use the Dashboard Controller with a Raspberry Pi and never used it before, we prepared a [simple guide to set up a new Raspberry Pi](https://github.com/prezi/dashboard-controller/wiki/New-Raspberry-Pi). 
 
-####Add SWAP area:
+#### Add SWAP area:
 The build needs some more memory than the Pi has by default. Simply type these to the console and let them do their job.
 
     sudo mkdir -p /import/nas
@@ -17,7 +17,7 @@ The build needs some more memory than the Pi has by default. Simply type these t
 
 and if you can see Swap, it was successful.
 
-####You need mercurial to download the GO sources.
+####Install mercurial to download the GO sources.
 
     sudo apt-get update
     sudo apt-get install -y mercurial gcc libc6-dev
@@ -56,7 +56,7 @@ You need to build the binaries here, please note that if the master and the slav
      dashboard-controller$ go install master
      dashboard-controller$ go install slave
 
-####Configure user authentication
+#### Configure user authentication
 After you installed master, you should configure the user authentication otherwise the master will fail.
 Create a file in the [project folder]/src/website/hash called user_authentication_data.txt which contains the following two lines:
 
@@ -67,7 +67,7 @@ If you want to access them from anywhere add it to the end of the “~/.profile 
 
      export PATH=$PATH:$HOME/dashboard-controller/bin
 
-####Make the master start automatically on system startup
+#### Make the master start automatically on system startup
 Open the rc.local file to edit:
 
      sudo nano /etc/rc.local
@@ -95,15 +95,17 @@ Disabling the graphical interface might worth consideration as it takes lots of 
 
 and choose the third option 3. Enable Boot Desktop.. and choose 1. Console Text console, requiring login (default)
 
-##Slave
+## Slave
 This description assumes, that you have followed [this](https://github.com/prezi/dashboard-controller/wiki/Setting-Up-a-New-Raspberry-Pi) description about how to set up a Pi, and your device automatically loads the GUI.
 
-##### Install chromium
+### Install dependencies and get the binary
+
+#### Install chromium
 
     sudo apt-get update
     sudo apt-get install chromium
 
-##### Get the binary
+#### Get the binary
 
 Create the directory and move to there
 
@@ -117,7 +119,7 @@ eg:
 
     curl 10.0.1.214:5000/get_slave_binary -X GET > slave
 
-##### Set the path
+#### Set the path
 
 This step is optional but this way it’s easier to continue
 
@@ -126,13 +128,13 @@ This step is optional but this way it’s easier to continue
 (Note this is a temporary setting, by closing the terminal window your setting will be lost.
 If you want to make it permanent, put it in the end of the “~/.profile” file)
 
-##### Run the slave
+### Run the slave
 
 You can run the executable with a specified slave name and master IP address. 
  
     slave [flag arguments]
 
-#####Slave flag arguments
+#### Slave flag arguments
 
 
 * **-slaveName**
@@ -157,7 +159,7 @@ Example usage:
     
 The slave will automatically map itself to the master and periodically emit heartbeats to the master. If the slave's heartbeats do not reach the master for some period of the time, the master will mark the slave as dead and remove it from the map of available slaves. 
 
-##### Make the slave start automatically on system startup
+#### Make the slave start automatically on system startup
 
 open the GUI-s autostart file to edit:
 
@@ -174,9 +176,9 @@ if you installed it globally or
     # Auto-run slave
     @path/to/slave/slave [flag arguments]
 
-If you want to run it with full path
+If you want to run it with full path.
 
-##### Make the slave start automatically on system startup with logging
+#### Make the slave start automatically on system startup with logging
 
 In this part it gets a little bit trickier. If you want to see the logs in a file, you have to redirect it, but you cannot do it in the LXDE autostart file, therefore we recommend a workaround and use a wrapper bash script.
 
