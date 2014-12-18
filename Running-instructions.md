@@ -35,11 +35,11 @@ With this flag you can set the slave output port. Normally you don't need to cha
 
 * **-masterIP**
 
-With this flag, specify the IP address of master.
+With this flag, specify the IP address of master. The default value is localhost.
 
 * **-masterPort**
 
-With this flag, specify the port number of master.
+With this flag, specify the port number of master. The default port number is 5000.
 
 Example usage:
 
