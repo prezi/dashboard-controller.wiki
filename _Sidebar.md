@@ -14,6 +14,7 @@
 
 ### Implementation 
 - [[Architecture | Architecture]]
+- [[Dependencies | Dependencies]]
 - [[Master | Master]]
 - [[Slave | Slave]]
 - [[Testing | Testing]]
