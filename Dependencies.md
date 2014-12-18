@@ -1,5 +1,3 @@
-## Dependencies
-
 This is the list of dependencies our app is using, we have not tested them on other versions.
 Guide for installation can be found in our [Set Up](https://github.com/prezi/dashboard-controller/wiki) pages.
 
