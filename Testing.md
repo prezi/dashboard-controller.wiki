@@ -1,4 +1,4 @@
-### Go Files
+### Go
 
 In order to run the tests, first install [Go](https://golang.org/)'s [testify](https://godoc.org/github.com/stretchr/testify) package with the command
 
@@ -18,7 +18,7 @@ The -cover flag will output the test coverage %.
 
 For more testing options, please see the this [Go blog post](http://blog.golang.org/cover). 
 
-### CoffeeScript Files
+### CoffeeScript
 
 We use the [Mocha](http://mochajs.org/) testing framework with [Chai](http://chaijs.com/) assertions. You also need to install [Node.js](http://nodejs.org/). We recommend using [npm](https://www.npmjs.org/) for installing [Mocha](http://mochajs.org/) and [Chai](http://chaijs.com/).
 You can install Mocha by using npm.

@@ -8,9 +8,9 @@
     - [[Master | Set-Up-on-OS-X#master]]
     - [[Slave | Set-Up-on-OS-X#slave]]
 - [[Submitting A URL | Submitting-a-URL]]
-    - [[On the website | Submitting-a-URL#on-the-website]]
+    - [[Website| Submitting-a-URL#website]]
         - [[Troubleshooting | Submitting-a-URL#troubleshooting]]
-    - [[On HipChat | Submitting-a-URL#on-hipchat]]
+    - [[HipChat | Submitting-a-URL#hipchat]]
 - [[Proxy | Proxy]]
     - [[mitmproxy | Proxy#mitmproxy]]
     - [[Slave | Proxy#slave]]
@@ -19,9 +19,10 @@
 ### Implementation 
 - [[Architecture | Architecture]]
 - [[Dependencies | Dependencies]]
-- [[Master | Master]]
-- [[Slave | Slave]]
-- [[Testing | Testing]]
 - [[Hubot for HipChat | Hubot-for-HipChat]]
+- [[Testing | Testing]]
+    - [[Go | Testing#go]]
+    - [[CoffeeScript | Testing#coffeescript]]
+
 
 ### [Contact](Contact)
