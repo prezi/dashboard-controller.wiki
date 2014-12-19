@@ -11,6 +11,10 @@
     - [[On the website | Submitting-a-URL#on-the-website]]
         - [[Troubleshooting | Submitting-a-URL#troubleshooting]]
     - [[On HipChat | Submitting-a-URL#on-hipchat]]
+- [[Proxy | Proxy]]
+    - [[mitmproxy | Proxy#mitmproxy]]
+    - [[Slave | Proxy#slave]]
+
 
 ### Implementation 
 - [[Architecture | Architecture]]

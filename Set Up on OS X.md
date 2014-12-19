@@ -5,7 +5,7 @@ If you are not familiar with Go and run into trouble with the following instruct
 You will need [Go](https://golang.org/) installed to run and/or compile the source code. 
 Clone this repository to the machine that will run the master. 
 
-If you would like to use the webiste with user authentication, install the following dependencies, 
+If you would like to use the website with user authentication, install the following dependencies, 
 
     dashboard-controller$ go get github.com/gorilla/mux
     dashboard-controller$ go get github.com/gorilla/securecookie
