@@ -1,4 +1,4 @@
-Our system utilizes [mitmproxy](https://mitmproxy.org/) to access secured domains. 
+If required, users can utilize [mitmproxy](https://mitmproxy.org/) to access secured domains. 
 
 # mitmproxy
 

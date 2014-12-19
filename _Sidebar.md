@@ -11,7 +11,7 @@
     - [[Website| Submitting-a-URL#website]]
         - [[Troubleshooting | Submitting-a-URL#troubleshooting]]
     - [[HipChat | Submitting-a-URL#hipchat]]
-- [[Proxy | Proxy]]
+- [[Proxy | Proxy]] (optional)
     - [[mitmproxy | Proxy#mitmproxy]]
     - [[Slave | Proxy#slave]]
 
