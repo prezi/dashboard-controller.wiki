@@ -6,19 +6,28 @@ Proxy features have only been optimized to run on Raspbian devices that do not r
 
 Install [mitmproxy](https://mitmproxy.org/doc/install.html) on the proxy device. 
 
-Create a Python script, something like proxyConfig.py. The script should contain the following, 
+Edit proxyConfig.py in src/proxy/proxy. The script should contain the following, 
 
 ```python
+
+DOMAIN = "secret.com"
+AUTHORIZATION_HEADER = "secret"
+
 def request(context, flow):
-    if flow.request.pretty_host(hostheader=True).endswith("prezi.com"):
-        flow.request.headers["Authorization"] = ["THIS IS AN AUTHORIZATION HEADER"]
+    if flow.request.pretty_host(hostheader=True).endswith(DOMAIN):
+        flow.request.headers["Authorization"] = [AUTHORIZATION_HEADER]
+
 ```
 
-Replace "THIS IS AN AUTHORIZATION HEADER" with your header string. 
+Set DOMAIN with the target domain and AUTHORIZATION_HEADER with your header string. 
 
 Run mitmproxy with the command
 
     $ mitmproxy -s proxyConfig.py 
+
+Then start proxy.go to manage the proxy device's iptables. Pass the master's IP address and port number as flags. For example, 
+
+    $ proxy.go -masterIP=10.0.0.180 -masterPort=5000
 
 ### Slave
 
