@@ -11,6 +11,7 @@
     - [[Website| Submitting-a-URL#website]]
         - [[Troubleshooting | Submitting-a-URL#troubleshooting]]
     - [[HipChat | Submitting-a-URL#hipchat]]
+- [[Set Up The HipChat Bot | Hubot-for-HipChat]]
 - [[Proxy | Proxy]] (optional)
     - [[mitmproxy | Proxy#mitmproxy]]
     - [[Slave | Proxy#slave]]
@@ -19,7 +20,6 @@
 ### Implementation 
 - [[Architecture | Architecture]]
 - [[Dependencies | Dependencies]]
-- [[Hubot for HipChat | Hubot-for-HipChat]]
 - [[Testing | Testing]]
     - [[Go | Testing#go]]
     - [[CoffeeScript | Testing#coffeescript]]
