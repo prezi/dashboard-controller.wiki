@@ -4,7 +4,7 @@ We used the open source [Hubot framework](https://hubot.github.com/) to implemen
 
 ## Installation
 
-In order to install the [Hubot framework](https://hubot.github.com/), you need to have Node.js and npm installed on your machine. Follow [this installation guide](github.com/github/hubot/blob/master/docs/README.md) to install Hubot and its dependencies.
+In order to install the [Hubot framework](https://hubot.github.com/), you need to have [Node.js](http://weworkweplay.com/play/raspberry-pi-nodejs/) and npm installed on your machine. Follow [this installation guide](github.com/github/hubot/blob/master/docs/README.md) to install Hubot and its dependencies.
 
 
 ## How to run the bot?
