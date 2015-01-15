@@ -119,6 +119,10 @@ eg:
 
     curl 10.0.1.214:5000/get_slave_binary -X GET > slave
 
+#### Make it executable
+
+    chmod +x slave
+
 #### Set the path
 
 This step is optional but this way it’s easier to continue
