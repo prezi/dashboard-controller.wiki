@@ -165,48 +165,26 @@ The slave will automatically map itself to the master and periodically emit hear
 
 #### Make the slave start automatically on system startup
 
-open the GUI-s autostart file to edit:
+In this part it gets a little bit trickier. If you want to see the logs in a file, you have to redirect it.
 
-    sudo nano /etc/xdg/lxsession/LXDE/autostart
+You need to create a desktop entry:
 
-Comment out all preset function calls (they begin with @). We don't need them and disabling them makes the system faster.
-Add the following lines to the end of the file:
+    sudo nano /etc/xdg/autostart/dashboard.desktop
 
-    # Auto-run slave
-    @slave [flag arguments]
+With the following content:
 
-if you installed it globally or
+    [Desktop Entry]
+    Name=Dashboard Controll Autostart
+    Exec=slave [flags] [redirect the log]
+    Type=Application
+    Terminal=false
 
-    # Auto-run slave
-    @path/to/slave/slave [flag arguments]
+For example:
 
-If you want to run it with full path.
+    [Desktop Entry]
+    Name=Dashboard Controll Autostart
+    Exec=slave -slaveName='leftPi' -masterIP=10.0.0.60 -masterPort=5000 &> ~/dashboard-log.txt &
+    Type=Application
+    Terminal=false
 
-#### Make the slave start automatically on system startup with logging
-
-In this part it gets a little bit trickier. If you want to see the logs in a file, you have to redirect it, but you cannot do it in the LXDE autostart file, therefore we recommend a workaround and use a wrapper bash script.
-
-Create a bash file (let's call it slave_startup.sh) in the project root folder.
-Add the following lines:
-
-    #! /bin/bash
-    
-    [slave path/]slave [flag arguments] > [path/to/logfile] 2>&1 &
-
-An example file:
-
-    #! /bin/bash
-    
-    /home/pi/dashboard-controller/bin/slave -slaveName="local slave" > /home/pi/dashboard-controller/slave_log.txt 2>&1 &
-
-In the next step make it executable with `chmod +x slave_startup.sh`. Open the LXDE autostart file with `sudo nano /etc/xdg/lxsession/LXDE/autostart`. Comment out every line beginning with a @ by putting a # in the beginning of the line.
-Add a new line where you call the newly created bash script:
-
-    ./[path/to/the/script]/slave_autostart.sh
-
-An example file:
-
-    #@lxpanel --profile LXDE
-    #@pcmanfm --desktop --profile LXDE
-    #@xscreensaver -no-splash
-    sh /home/pi/dashboard-controller/slave_startup.sh
+This script will start a slave on startup with slavename "left Pi", and will connect to the master with the specified data. This script redirects its errors and outputs to the dashboard-log.txt file in the home directory. It might be useful in case of failure. The redirection is optional.

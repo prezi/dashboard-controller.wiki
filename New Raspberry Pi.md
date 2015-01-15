@@ -25,6 +25,7 @@ The following configurations should be executed:
 (Raspbian image file is as tiny as it can be in order to make the download faster. It’s not possible to work on such a tiny disk, so we need to expand it. With this command it can be done easily)
  3. Enable Boot Desktop / Desktop Log in as User ‘pi’ (optional, when needed)
 (as it will be necessary to reboot the computer a couple of times, and setting up the Wifi is quite painful from terminal, we recommend this)
+ 7. Overclock: Try to set to the highest setting. If it fails booting, press the shift key, and choose a lower setting. You can read about it [here](http://www.raspberrypi.org/introducing-turbo-mode-up-to-50-more-performance-for-free/)
  8. Advanced Options / A3. Memory Split 
 delete 64 and set it to 16
 (This will make the build much faster.)
