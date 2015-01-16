@@ -50,16 +50,7 @@ and when it is finished type to restart and apply changes
 Not updating the firmware may lead to error, we recommend to do this step.
 
 ###Prevent Pi from Powersave Mode
-You need to edit the /etc/rc.local file. In a terminal window run 
+Edit `/etc/lightdm/lightdm.conf` and use the following `xserver-command`:
 
-    sudo nano /etc/rc.local
-
-After the initial comments (lines beginning with '#') add the following line: 
-
-    setterm -blank 0 -powerdown 0 -powersave off
-
-Save the file then. In order to apply changes either run 
-
-    source /etc/rc.local 
-
-or reboot the Pi.
+    [SeatDefaults]
+    xserver-command=X -s 0 -dpms
