@@ -33,7 +33,16 @@ Then start proxy.go to manage the proxy device's iptables. Pass the master's IP 
 
 [Install your mitmproxy's certificate authority](https://mitmproxy.org/doc/ssl.html) on the slave device.
 
-Configure the slave device to use the proxy as a default gateway or configure the device to forward all HTTP/HTTPS requests to the proxy. 
+For Raspbian, create a directory for the mitmproxy CA certificate in /usr/share/ca-certificates
 
-At slave start up, configure the slaves with the flag -proxyURL=[proxy_IP_address]:8080. By default, mitmproxy runs on port 8080.
+    $ sudo mkdir /usr/share/ca-certificates/mitmproxy
 
+Replace the deafult '.pem' extension of mitmproxy-ca-cert.pem with '.crt', so that it becomes mitmproxy-ca-cert.crt. Copy the '.crt' file to the directory
+
+    $ sudo cp mitmproxy-ca-cert.crt /usr/share/ca-certificates/mitmproxy/mitmproxy-ca-cert.crt
+
+Let Ubuntu add the '.crt' file's path relative to /usr/share/ca-certificates to /etc/ca-certificates.conf
+
+    $ sudo dpkg-reconfigure ca-certificates
+
+The slave will now trust information served by the mitmproxy. 
