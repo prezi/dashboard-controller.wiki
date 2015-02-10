@@ -48,7 +48,7 @@ Replace the deafult '.pem' extension of mitmproxy-ca-cert.pem with '.crt', so th
 
     $ sudo cp mitmproxy-ca-cert.crt /usr/share/ca-certificates/mitmproxy/mitmproxy-ca-cert.crt
 
-Let Ubuntu add the '.crt' file's path relative to /usr/share/ca-certificates to /etc/ca-certificates.conf
+Add the '.crt' file's path relative to /usr/share/ca-certificates to /etc/ca-certificates.conf
 
     $ sudo dpkg-reconfigure ca-certificates
 
