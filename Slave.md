@@ -1,4 +1,3 @@
-## Slave
 This description assumes, that you have followed [this](https://github.com/prezi/dashboard-controller/wiki/Setting-Up-a-New-Raspberry-Pi) description about how to set up a Pi, and your device automatically loads the GUI.
 
 ### Install dependencies and get the binary
