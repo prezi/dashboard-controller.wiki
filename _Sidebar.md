@@ -2,8 +2,8 @@
 ### User Manual
 - [[Set Up on Raspbian | Set-Up-on-Raspbian]]
     - [[New Raspberry Pi | New-Raspberry-Pi]]
-    - [[Master | Set-Up-on-Raspbian#master]]
-    - [[Slave | Set-Up-on-Raspbian#slave]]
+    - [[Master | Master]]
+    - [[Slave | Slave]]
 - [[Set Up on OS X | Set-Up-on-OS-X]]
     - [[Master | Set-Up-on-OS-X#master]]
     - [[Slave | Set-Up-on-OS-X#slave]]
